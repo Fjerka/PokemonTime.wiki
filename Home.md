@@ -9,3 +9,5 @@ http://www.spriters-resource.com/game_boy_advance/pokemonfireredleafgreen/
 http://pokemonfangames.deviantart.com/gallery/28808269/Tiles-and-tilesets?set=28808269&offset=0
 
 http://www.pokecommunity.com/forumdisplay.php?f=66&prefixid=
+
+http://www.pokecommunity.com/showthread.php?t=344986
