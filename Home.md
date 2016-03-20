@@ -13,3 +13,5 @@ http://www.pokecommunity.com/forumdisplay.php?f=66&prefixid=
 http://www.pokecommunity.com/showthread.php?t=344986
 
 http://www.pokecommunity.com/showthread.php?t=161616
+
+http://www.pokecommunity.com/showthread.php?t=161616
